@@ -34,7 +34,7 @@ class LoginActivity
 
 ```
 
-# Creating a clean and simple click-listener implementation
+# Creating a clean and simple view click-listener
 
 
 ```kt
