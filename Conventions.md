@@ -34,6 +34,8 @@ class LoginActivity
 
 ```
 
+---
+
 # Creating a clean and simple view click-listener
 
 
@@ -72,6 +74,37 @@ class LoginActivity
             //     Than creating and initialising variables for each one (half the code)
         }
     }
+}
+
+```
+
+---
+
+# Catching text input updates cleanly
+
+```kt
+
+fun EditText.onTextChanged(afterTextChanged: (String) -> Unit) {
+    this.addTextChangedListener(object : TextWatcher {
+
+        override fun beforeTextChanged(
+            s: CharSequence?, start: Int, count: Int, after: Int
+        ) {
+        }
+
+        override fun onTextChanged(
+            s: CharSequence?, start: Int, before: Int, count: Int
+        ) {
+        }
+
+        /**
+         * Called after the text has been changed.
+         * This is the only important override.
+         */
+        override fun afterTextChanged(editable: android.text.Editable?) {
+            afterTextChanged.invoke(editable.toString())
+        }
+    })
 }
 
 ```
