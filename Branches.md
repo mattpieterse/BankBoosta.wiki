@@ -2,7 +2,7 @@
 
 The staged release approach is used in this repository.
 
-Essentially, the `main` branch always remains as a fully functioning version of the application. Changes and updates are pushed to and from the `staging` branch, and then merged into `main`. Similar to an app store, merging to main is pushing a working update.
+Essentially, the `main` branch always remains as a fully functioning version of the application. Changes and updates are pushed to and from the `staging` branch, and then merged into `main`. Similar to an app store, merging to main is pushing a working update. Only the assigned member should push these releases to the main branch. There should never be commits on main, only merges.
 
 ![Diagram](https://www.mermaidchart.com/raw/f07120ad-1836-4378-9ee3-0589166597e9?theme=light&version=v0.1&format=png)
 
