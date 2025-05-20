@@ -80,7 +80,7 @@ class LoginActivity
 
 ---
 
-# Catching text inputs cleanly
+# Catching text changes cleanly
 
 ```kt
 
